@@ -60,9 +60,11 @@ This is coursework on small benchmark datasets, kept as a record. The course pro
 pip install -r requirements.txt
 
 # Diffusion
-python train.py --config configs/diffusion/mnist.yaml
-python train.py --config configs/diffusion/cifar10.yaml
+python train.py --config configs/diffusion/mnist.yaml --download
+python train.py --config configs/diffusion/cifar10.yaml --download
 
 # Autoencoder baselines
-python train.py --models ae dae vae --dataset mnist --latent-dim 16
+python train.py --models ae dae vae --dataset mnist --latent-dim 16 --download
 ```
+
+Dataset downloads are off by default, so `--download` is needed the first time on a fresh checkout.
